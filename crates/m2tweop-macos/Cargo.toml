@@ -1,0 +1,13 @@
+[package]
+name = "m2tweop-macos"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+m2tweop-rs = { path = "../m2tweop-rs" }
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,7 @@
+[package]
+name = "m2tw-macos-probe"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+m2tweop-macos = { path = "../../crates/m2tweop-macos" }

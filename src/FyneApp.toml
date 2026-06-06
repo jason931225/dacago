@@ -1,0 +1,8 @@
+Website = "https://www.divide-and-conquer-ago.com/"
+
+[Details]
+  Icon = "favicon.ico"
+  Name = "AGO_Launcher"
+  ID = "divide.and.conquer.ago.launcher"
+  Version = "0.0.1"
+  Build = 8

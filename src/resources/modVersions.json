@@ -1,0 +1,88 @@
+{
+  "modVersions": [
+    {
+      "version": "3.0.5",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.0.5_fix.zip",
+      "sgc": true
+    },
+    {
+      "version": "3.0.6",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.0.6.zip",
+      "sgc": true
+    },
+    {
+      "version": "3.0.7",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.0.7.zip",
+      "sgc": true
+    },
+    {
+      "version": "3.0.8",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.0.8.zip",
+      "sgc": true
+    },
+    {
+      "version": "3.0.9",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.0.9.zip",
+      "sgc": true
+    },
+    {
+      "version": "3.1.0",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.1.0.zip",
+      "sgc": false
+    },
+    {
+      "version": "3.1.1",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.1.1_fix.zip",
+      "sgc": false
+    },
+    {
+      "version": "3.1.2",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.1.2.zip",
+      "sgc": false
+    },
+    {
+      "version": "3.1.3",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.1.3.zip",
+      "sgc": false
+    },
+    {
+      "version": "3.1.4",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.1.4.zip",
+      "sgc": false
+    },
+    {
+      "version": "3.1.5",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.1.5.zip",
+      "sgc": true
+    },
+    {
+      "version": "3.1.6",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.1.6.zip",
+      "sgc": true
+    },
+    {
+      "version": "3.1.7",
+      "latest": false,
+      "url": "https://divide-and-conquer-ago.com/3.1.7.zip",
+      "sgc": true
+    },
+    {
+      "version": "3.1.8",
+      "latest": true,
+      "url": "https://divide-and-conquer-ago.com/3.1.8.zip",
+      "sgc": true
+    }
+  ]
+}

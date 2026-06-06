@@ -1,0 +1,12 @@
+[package]
+name = "ago-extractor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+flate2 = { version = "1", default-features = false, features = ["zlib"] }
+inno = { git = "https://github.com/russellbanks/inno", features = ["extract"] }
+lzma-rust2 = { version = "0.16", default-features = false, features = ["std"] }
+regex = "1"
